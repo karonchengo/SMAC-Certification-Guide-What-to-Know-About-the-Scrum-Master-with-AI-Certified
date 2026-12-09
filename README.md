@@ -1,0 +1,1 @@
+# SMAC-Certification-Guide-What-to-Know-About-the-Scrum-Master-with-AI-Certified
